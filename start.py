@@ -25,6 +25,8 @@ from modules.alert.alert import Alert
 from _project_dir import project_dir
 
 
+import utils.transport
+import utils.session
 class Engine(object):
     def __init__(self):
         self.event_log_modules_map = None
